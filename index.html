@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Game</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    <div class="start">
+        <div class="start-content">
+            <img src="imgs/bg.png" alt="">
+            <div class="start-text">
+                <h4>Hello there ! let's check your memory</h4>
+                
+            </div>
+            <button class="start-btn">Start Play</button>
+
+        </div>
+    </div>
+     <!-- Information Section-->
+     
+    <div class="information">
+        <div class="info">
+            <h3>matched: <span class="matched">0</span></h3>
+            <h3>Wrong Tries: <span class="tries">0</span></h3>  
+            <h4><i class="fa fa-clock-o"></i><span class="time">40</span></h4>
+        </div>
+    </div>
+
+    <!-- Memory Game Blocks -->
+
+    <div class="memory-game-blocks">
+        <!-- Block -->
+        <div class="game-block" data-technology="card1">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="imgs/card1.png" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-technology="card1">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="imgs/card1.png" alt="">
+            </div>
+        </div>
+         <!-- Block -->
+         <div class="game-block" data-technology="card2">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="imgs/card2.png" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-technology="card2">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="imgs/card2.png" alt="">
+            </div>
+        </div>
+         <!-- Block -->
+         <div class="game-block" data-technology="card3">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="imgs/card3.png" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-technology="card3">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="imgs/card3.png" alt="">
+            </div>
+        </div>
+         <!-- Block -->
+         <div class="game-block" data-technology="card4">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="imgs/card4.png" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-technology="card4">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="imgs/card4.png" alt="">
+            </div>
+        </div>
+         <!-- Block -->
+         <div class="game-block" data-technology="card5">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="imgs/card5.png" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-technology="card5">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="imgs/card5.png" alt="">
+            </div>
+        </div>
+         <!-- Block -->
+         <div class="game-block" data-technology="card6">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="imgs/card6.png" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-technology="card6">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="imgs/card6.png" alt="">
+            </div>
+        </div>
+    </div>
+
+    <!-- Game Over -->
+    <div class="game-over">
+        <div class="restart-text">
+            <img src="imgs/sad.png" alt="">
+            <h3>game over</h3>
+            <button class='restart-btn'><a href='index.html'>Restart</a></button>
+        </div>
+    </div>
+
+    <!-- Win Game -->
+    <div class="win">
+        <div class="win-block">
+            <img src="imgs/happy.png" alt="">
+            <h2>CONGRATULATION YOU WIN THE GAME</h2>
+            <h3>WRONG TRIES: <span class="win-info">10</span></h3>
+            <button><a href='index.html'>play again</a></button>
+        </div>
+    </div>
+
+    <audio id="success" src="audio/success.mp3" preload="auto"></audio>
+    <audio id="fail" src="audio/fail.mp3" preload="auto"></audio>
+ <audio id="win" src="audio/win.mp3" preload="auto"></audio>
+   <audio id="lose" src="audio/lose.mp3" preload="auto"></audio>
+<script src="js/main.js"></script>
+</body>
+</html>
